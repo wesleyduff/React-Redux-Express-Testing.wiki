@@ -1,0 +1,2 @@
+# Documentation
+Documentation is key when creating a robust application. A week, month, year passes by... you will forget why you did what you did. Documentation also helps new hires or others that are helping out from other teams understand the code base. 
