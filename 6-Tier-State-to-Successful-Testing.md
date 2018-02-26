@@ -1,3 +1,12 @@
+# 6 stages of successful testing
+
+- Static Analysis (flow)
+- Unit Testing ( Jest, Enzyme - shallow)
+- Integration Testing ( Jest, Enzyme - mount, event driven : clicks, changes….)
+- Ui Testing | e2e (chromeless and AWS Lambdas)
+- Performance Testing | Artillery.io 
+- Accessibility Testing | Google Lighthouse
+
 ## How what to test :
 Write your tests as if you are the user 
 Write tests for anything that is NOT static. Write tests for only things that will change 
@@ -80,17 +89,6 @@ Performance testing is something that comes when there is a problem. We should b
 - Offload testing workload to an AWS lambda to free up Jenkin builds or dev machines.
 
 
-
-
-
-6 stages of successful testing
-
-- Static Analysis (flow)
-- Unit Testing ( Jest, Enzyme - shallow)
-- Integration Testing ( Jest, Enzyme - mount, event driven : clicks, changes….)
-- Ui Testing | e2e (chromeless and AWS Lambdas)
-- Performance Testing | Artillery.io 
-- Accessibility Testing | Google Lighthouse
 
 *Random notes*
 
